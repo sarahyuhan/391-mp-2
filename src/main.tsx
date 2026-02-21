@@ -1,1 +1,10 @@
-git remote set-url origin https://github.com/sarahyuhan/391-mp-2.git
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.tsx'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
